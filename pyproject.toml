@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "durly"
+dynamic = ["version"]
+description = "Parse and format human-friendly durations like '1h30m', '2 days, 3 hours', '1:30:00' and 'PT1H30M'. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Your Name" }]
+keywords = ["duration", "timedelta", "parse", "format", "iso8601", "time"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/YOUR-USERNAME/durly"
+Issues = "https://github.com/YOUR-USERNAME/durly/issues"
+Changelog = "https://github.com/YOUR-USERNAME/durly/blob/main/CHANGELOG.md"
+
+[tool.setuptools.dynamic]
+version = { attr = "durly.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+durly = ["py.typed"]
